@@ -15,7 +15,7 @@
       }
     },
     "lastNotifyAt": 1793010931982,
-    "lastCheckAt": 1796344844980
+    "lastCheckAt": 1796345139586
   },
   "8717": {
     "channels": {
@@ -57,7 +57,7 @@
       }
     },
     "lastNotifyAt": 1794864044687,
-    "lastCheckAt": 1796344844981
+    "lastCheckAt": 1796345139587
   },
   "8718": {
     "channels": {
@@ -103,7 +103,7 @@
       }
     },
     "lastNotifyAt": 1796305236594,
-    "lastCheckAt": 1796344844981
+    "lastCheckAt": 1796345139586
   },
   "8721": {
     "channels": {
@@ -149,7 +149,7 @@
       }
     },
     "lastNotifyAt": 1796305539583,
-    "lastCheckAt": 1796344844981
+    "lastCheckAt": 1796345139587
   },
   "8929": {
     "channels": {
@@ -162,7 +162,7 @@
         "lastNotifiedTime": "2026-08-21 21:18:31"
       },
       "6607": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:28:15"
       },
       "32868": {
@@ -195,7 +195,7 @@
       }
     },
     "lastNotifyAt": 1796344545101,
-    "lastCheckAt": 1796344844982
+    "lastCheckAt": 1796345139588
   },
   "11627": {
     "channels": {
@@ -253,7 +253,7 @@
       }
     },
     "lastNotifyAt": 1796304936063,
-    "lastCheckAt": 1796344844982
+    "lastCheckAt": 1796345139588
   },
   "11693": {
     "channels": {
@@ -307,7 +307,7 @@
       }
     },
     "lastNotifyAt": 1794413146726,
-    "lastCheckAt": 1796344844983
+    "lastCheckAt": 1796345139588
   },
   "12463": {
     "channels": {
@@ -393,7 +393,7 @@
       }
     },
     "lastNotifyAt": 1794540041858,
-    "lastCheckAt": 1796344844985
+    "lastCheckAt": 1796345139590
   },
   "12483": {
     "channels": {
@@ -475,7 +475,7 @@
       }
     },
     "lastNotifyAt": 1792661133880,
-    "lastCheckAt": 1796344844986
+    "lastCheckAt": 1796345139590
   },
   "12509": {
     "channels": {
@@ -500,7 +500,7 @@
         "lastNotifiedTime": null
       },
       "6735": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:29:22"
       },
       "32843": {
@@ -537,7 +537,7 @@
       },
       "194809": {
         "isInStock": 0,
-        "lastNotifiedTime": "2026-11-17 17:11:12"
+        "lastNotifiedTime": "2026-12-04 08:31:01"
       },
       "518924": {
         "isInStock": 0,
@@ -568,8 +568,8 @@
         "lastNotifiedTime": "2026-09-14 22:19:15"
       }
     },
-    "lastNotifyAt": 1796344545102,
-    "lastCheckAt": 1796344844983
+    "lastNotifyAt": 1796345139588,
+    "lastCheckAt": 1796345139588
   },
   "12513": {
     "channels": {
@@ -582,7 +582,7 @@
         "lastNotifiedTime": "2026-02-17 00:00:31"
       },
       "6736": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:29:54"
       },
       "32844": {
@@ -611,7 +611,7 @@
       }
     },
     "lastNotifyAt": 1796344545103,
-    "lastCheckAt": 1796344844984
+    "lastCheckAt": 1796345139589
   },
   "12550": {
     "channels": {
@@ -636,7 +636,7 @@
         "lastNotifiedTime": null
       },
       "6666": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:29:54"
       },
       "32829": {
@@ -705,7 +705,7 @@
       }
     },
     "lastNotifyAt": 1796344545103,
-    "lastCheckAt": 1796344844984
+    "lastCheckAt": 1796345139589
   },
   "12567": {
     "channels": {
@@ -718,7 +718,7 @@
         "lastNotifiedTime": null
       },
       "6665": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:30:31"
       },
       "32819": {
@@ -743,7 +743,7 @@
       }
     },
     "lastNotifyAt": 1796344545104,
-    "lastCheckAt": 1796344844985
+    "lastCheckAt": 1796345139590
   },
   "12570": {
     "channels": {
@@ -768,7 +768,7 @@
         "lastNotifiedTime": null
       },
       "6664": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-04 08:30:31"
       },
       "32820": {
@@ -833,7 +833,7 @@
       }
     },
     "lastNotifyAt": 1796344545103,
-    "lastCheckAt": 1796344844984
+    "lastCheckAt": 1796345139589
   },
   "14226": {
     "channels": {
@@ -871,7 +871,7 @@
       }
     },
     "lastNotifyAt": 1796305539587,
-    "lastCheckAt": 1796344844987
+    "lastCheckAt": 1796345139591
   },
   "14633": {
     "channels": {
@@ -913,6 +913,6 @@
       }
     },
     "lastNotifyAt": 1796304936066,
-    "lastCheckAt": 1796344844986
+    "lastCheckAt": 1796345139591
   }
 }
