@@ -15,7 +15,7 @@
       }
     },
     "lastNotifyAt": 1793010931982,
-    "lastCheckAt": 1796894731796
+    "lastCheckAt": 1796895043290
   },
   "8717": {
     "channels": {
@@ -57,7 +57,7 @@
       }
     },
     "lastNotifyAt": 1796655933999,
-    "lastCheckAt": 1796894731797
+    "lastCheckAt": 1796895043291
   },
   "8718": {
     "channels": {
@@ -103,7 +103,7 @@
       }
     },
     "lastNotifyAt": 1796305236594,
-    "lastCheckAt": 1796894731796
+    "lastCheckAt": 1796895043291
   },
   "8721": {
     "channels": {
@@ -149,7 +149,7 @@
       }
     },
     "lastNotifyAt": 1796768736195,
-    "lastCheckAt": 1796894731797
+    "lastCheckAt": 1796895043291
   },
   "8929": {
     "channels": {
@@ -195,7 +195,7 @@
       }
     },
     "lastNotifyAt": 1796890236724,
-    "lastCheckAt": 1796894731797
+    "lastCheckAt": 1796895043292
   },
   "11627": {
     "channels": {
@@ -253,7 +253,7 @@
       }
     },
     "lastNotifyAt": 1796768736196,
-    "lastCheckAt": 1796894731798
+    "lastCheckAt": 1796895043292
   },
   "11693": {
     "channels": {
@@ -307,7 +307,7 @@
       }
     },
     "lastNotifyAt": 1794413146726,
-    "lastCheckAt": 1796894731798
+    "lastCheckAt": 1796895043293
   },
   "12463": {
     "channels": {
@@ -393,7 +393,7 @@
       }
     },
     "lastNotifyAt": 1796852133931,
-    "lastCheckAt": 1796894731800
+    "lastCheckAt": 1796895043357
   },
   "12483": {
     "channels": {
@@ -475,7 +475,7 @@
       }
     },
     "lastNotifyAt": 1796789734347,
-    "lastCheckAt": 1796894731800
+    "lastCheckAt": 1796895043358
   },
   "12509": {
     "channels": {
@@ -569,7 +569,7 @@
       }
     },
     "lastNotifyAt": 1796877049391,
-    "lastCheckAt": 1796894731798
+    "lastCheckAt": 1796895043293
   },
   "12513": {
     "channels": {
@@ -611,7 +611,7 @@
       }
     },
     "lastNotifyAt": 1796877049391,
-    "lastCheckAt": 1796894731799
+    "lastCheckAt": 1796895043293
   },
   "12550": {
     "channels": {
@@ -705,7 +705,7 @@
       }
     },
     "lastNotifyAt": 1796852744771,
-    "lastCheckAt": 1796894731799
+    "lastCheckAt": 1796895043356
   },
   "12567": {
     "channels": {
@@ -743,7 +743,7 @@
       }
     },
     "lastNotifyAt": 1796853038862,
-    "lastCheckAt": 1796894731800
+    "lastCheckAt": 1796895043357
   },
   "12570": {
     "channels": {
@@ -788,7 +788,7 @@
         "lastNotifiedTime": "2026-06-05 14:37:11"
       },
       "39789": {
-        "isInStock": 1,
+        "isInStock": 0,
         "lastNotifiedTime": "2026-12-09 21:46:07"
       },
       "64559": {
@@ -833,7 +833,7 @@
       }
     },
     "lastNotifyAt": 1796882729929,
-    "lastCheckAt": 1796894731799
+    "lastCheckAt": 1796895043357
   },
   "14226": {
     "channels": {
@@ -871,7 +871,7 @@
       }
     },
     "lastNotifyAt": 1796305539587,
-    "lastCheckAt": 1796894731801
+    "lastCheckAt": 1796895043358
   },
   "14633": {
     "channels": {
@@ -913,6 +913,6 @@
       }
     },
     "lastNotifyAt": 1796769338328,
-    "lastCheckAt": 1796894731800
+    "lastCheckAt": 1796895043358
   }
 }
